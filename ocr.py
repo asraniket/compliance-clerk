@@ -9,6 +9,7 @@ Strategy:
   For Lease Deeds only the first MAX_LEASE_PAGES pages are processed.
 """
 
+
 from __future__ import annotations
 
 import logging
