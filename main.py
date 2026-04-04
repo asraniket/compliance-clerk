@@ -240,7 +240,7 @@ def _merge(
     Join Final Orders and Lease Deeds on survey_no.
     Rows without a matching counterpart are still included (partial rows).
     """
-    # Index lease deeds by survey_no extracted from source filename
+   
     lease_index: dict[str, LeaseDeedData] = {}
     for ld in lease_deeds:
         key = survey_no_from_filename(ld.source_file or "") or ""
